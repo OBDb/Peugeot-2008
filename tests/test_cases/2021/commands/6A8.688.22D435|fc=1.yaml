@@ -4,5 +4,5 @@ test_cases:
     2008_COMPUTER_T: 36
   response: 6880562D4350024
 - expected_values:
-    2008_COMPUTER_T: 53
-  response: 6880562D4350035
+    2008_COMPUTER_T: 71
+  response: 6880562D4350047

@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     2008_BRAKE_CIRCUIT_P: 17.7
   response: 6890562D70E02D7
+- expected_values:
+    2008_BRAKE_CIRCUIT_P: 30.8
+  response: 6890562D70E035A

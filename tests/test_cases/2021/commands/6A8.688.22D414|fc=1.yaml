@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     2008_AAT_6A8: 18
   response: 6880562D4140012
+- expected_values:
+    2008_AAT_6A8: 19
+  response: 6880562D4140013
