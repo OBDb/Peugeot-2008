@@ -21,3 +21,6 @@ test_cases:
 - expected_values:
     2008_SERVICE_BAT_CHG_STAT: 91.1875
   response: 6880562D46705B3
+- expected_values:
+    2008_SERVICE_BAT_CHG_STAT: 91.375
+  response: 6880562D46705B6

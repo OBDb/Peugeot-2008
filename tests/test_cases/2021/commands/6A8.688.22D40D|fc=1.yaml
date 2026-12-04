@@ -1,5 +1,8 @@
 command_id: 6A8.688.22D40D|fc=1
 test_cases:
 - expected_values:
+    2008_ECT_TGT: 85
+  response: 6880562D40D0055
+- expected_values:
     2008_ECT_TGT: 103
   response: 6880562D40D0067

@@ -13,5 +13,8 @@ test_cases:
     2008_COMPUTER_POWER_SUP_V: 14
   response: 6890462D5518C
 - expected_values:
+    2008_COMPUTER_POWER_SUP_V: 14.1
+  response: 6890462D5518D
+- expected_values:
     2008_COMPUTER_POWER_SUP_V: 14.8
   response: 6890462D55194

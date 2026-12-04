@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     2008_GMV_ELEC_COOLING_FAN: 0
   response: 6880462D42F00
+- expected_values:
+    2008_GMV_ELEC_COOLING_FAN: 1
+  response: 6880462D42F01
