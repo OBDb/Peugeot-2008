@@ -1,0 +1,8 @@
+command_id: 6A9.689.22D70B|fc=1
+test_cases:
+- expected_values:
+    2008_AUTOMATIC_TRANS_PARK: 0
+  response: 6890462D70B00
+- expected_values:
+    2008_AUTOMATIC_TRANS_PARK: 1
+  response: 6890462D70B01

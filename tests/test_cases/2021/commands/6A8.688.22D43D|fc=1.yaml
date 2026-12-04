@@ -1,0 +1,5 @@
+command_id: 6A8.688.22D43D|fc=1
+test_cases:
+- expected_values:
+    2008_ENGAGED_GEAR: 0
+  response: 6880462D43D00

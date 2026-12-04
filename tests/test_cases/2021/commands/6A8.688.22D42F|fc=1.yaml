@@ -1,0 +1,5 @@
+command_id: 6A8.688.22D42F|fc=1
+test_cases:
+- expected_values:
+    2008_GMV_ELEC_COOLING_FAN: 0
+  response: 6880462D42F00

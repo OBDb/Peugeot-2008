@@ -1,0 +1,14 @@
+command_id: 6A8.688.22D462|fc=1
+test_cases:
+- expected_values:
+    2008_CRANK_SPD: 360
+  response: 6880562D46202D0
+- expected_values:
+    2008_CRANK_SPD: 383
+  response: 6880562D46202FE
+- expected_values:
+    2008_CRANK_SPD: 897
+  response: 6880562D4620702
+- expected_values:
+    2008_CRANK_SPD: 1324
+  response: 6880562D4620A58

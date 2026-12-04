@@ -1,0 +1,8 @@
+command_id: 6A9.689.22D606|fc=1
+test_cases:
+- expected_values:
+    2008_SLT_LINE_P_VARIATION: 260
+  response: 6890462D6061A
+- expected_values:
+    2008_SLT_LINE_P_VARIATION: 480
+  response: 6890462D60630

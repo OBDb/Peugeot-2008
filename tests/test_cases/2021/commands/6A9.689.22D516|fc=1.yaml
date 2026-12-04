@@ -1,0 +1,8 @@
+command_id: 6A9.689.22D516|fc=1
+test_cases:
+- expected_values:
+    2008_CHANGE_REPORT: 0
+  response: 6890462D51600
+- expected_values:
+    2008_CHANGE_REPORT: 1
+  response: 6890462D51601

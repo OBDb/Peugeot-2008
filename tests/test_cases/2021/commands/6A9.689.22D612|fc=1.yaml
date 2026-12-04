@@ -1,0 +1,17 @@
+command_id: 6A9.689.22D612|fc=1
+test_cases:
+- expected_values:
+    2008_CTRL_CURRENT_P_C2: 100
+  response: 6890462D6120A
+- expected_values:
+    2008_CTRL_CURRENT_P_C2: 490
+  response: 6890462D61231
+- expected_values:
+    2008_CTRL_CURRENT_P_C2: 670
+  response: 6890462D61243
+- expected_values:
+    2008_CTRL_CURRENT_P_C2: 680
+  response: 6890462D61244
+- expected_values:
+    2008_CTRL_CURRENT_P_C2: 690
+  response: 6890462D61245

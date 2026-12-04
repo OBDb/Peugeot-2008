@@ -1,0 +1,11 @@
+command_id: 6A9.689.22D530|fc=1
+test_cases:
+- expected_values:
+    2008_AVG_FRONT_WHL_SPD: 0
+  response: 6890562D5300000
+- expected_values:
+    2008_AVG_FRONT_WHL_SPD: 552.87999
+  response: 6890562D53035FE
+- expected_values:
+    2008_AVG_FRONT_WHL_SPD: 617.71999
+  response: 6890562D5303C53

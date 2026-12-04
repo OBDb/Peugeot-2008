@@ -1,0 +1,5 @@
+command_id: 6A8.688.22D724|fc=1
+test_cases:
+- expected_values:
+    2008_ECO_MODE_OFF_ST: 1
+  response: 6880462D72401

@@ -1,0 +1,8 @@
+command_id: 6A9.689.22D60F|fc=1
+test_cases:
+- expected_values:
+    2008_SHIFT_SOLENOID_MEAS_CURRENT_SC4: 0
+  response: 6890462D60F00
+- expected_values:
+    2008_SHIFT_SOLENOID_MEAS_CURRENT_SC4: 10
+  response: 6890462D60F01

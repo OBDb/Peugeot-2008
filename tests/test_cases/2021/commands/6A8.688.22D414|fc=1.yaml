@@ -1,0 +1,5 @@
+command_id: 6A8.688.22D414|fc=1
+test_cases:
+- expected_values:
+    2008_AAT_6A8: 18
+  response: 6880562D4140012

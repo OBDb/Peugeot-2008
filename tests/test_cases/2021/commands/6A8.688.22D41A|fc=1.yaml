@@ -1,0 +1,8 @@
+command_id: 6A8.688.22D41A|fc=1
+test_cases:
+- expected_values:
+    2008_START_PERMISSION: 0
+  response: 6880462D41A00
+- expected_values:
+    2008_START_PERMISSION: 1
+  response: 6880462D41A01

@@ -1,0 +1,20 @@
+command_id: 6A9.689.22D608|fc=1
+test_cases:
+- expected_values:
+    2008_CTRL_CURRENT_P_B1: 100
+  response: 6890462D6080A
+- expected_values:
+    2008_CTRL_CURRENT_P_B1: 300
+  response: 6890462D6081E
+- expected_values:
+    2008_CTRL_CURRENT_P_B1: 360
+  response: 6890462D60824
+- expected_values:
+    2008_CTRL_CURRENT_P_B1: 370
+  response: 6890462D60825
+- expected_values:
+    2008_CTRL_CURRENT_P_B1: 380
+  response: 6890462D60826
+- expected_values:
+    2008_CTRL_CURRENT_P_B1: 490
+  response: 6890462D60831

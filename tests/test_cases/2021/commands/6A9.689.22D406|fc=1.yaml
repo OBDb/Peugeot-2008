@@ -1,0 +1,5 @@
+command_id: 6A9.689.22D406|fc=1
+test_cases:
+- expected_values:
+    2008_ENG_RESTART_CNT: 0
+  response: 6890762D40600000000

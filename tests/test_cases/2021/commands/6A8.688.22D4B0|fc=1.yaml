@@ -1,0 +1,8 @@
+command_id: 6A8.688.22D4B0|fc=1
+test_cases:
+- expected_values:
+    2008_CRUISE_CTRL_RW_STAT: 2
+  response: 6880462D4B002
+- expected_values:
+    2008_CRUISE_CTRL_RW_STAT: 3
+  response: 6880462D4B003

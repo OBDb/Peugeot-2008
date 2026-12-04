@@ -1,0 +1,8 @@
+command_id: 6A9.689.22D703|fc=1
+test_cases:
+- expected_values:
+    2008_ENG_START: 0
+  response: 6890462D70300
+- expected_values:
+    2008_ENG_START: 1
+  response: 6890462D70301

@@ -1,0 +1,5 @@
+command_id: 6A8.688.22D48C|fc=1
+test_cases:
+- expected_values:
+    2008_TURBOCHARGER_FIRST: 1
+  response: 6880462D48C01

@@ -1,0 +1,8 @@
+command_id: 6A9.689.22D749|fc=1
+test_cases:
+- expected_values:
+    2008_NUM_GEAR_ENGAGEMENTS_3: 250543
+  response: 6890762D7490003D2AF
+- expected_values:
+    2008_NUM_GEAR_ENGAGEMENTS_3: 250556
+  response: 6890762D7490003D2BC

@@ -1,0 +1,11 @@
+command_id: 6A8.688.22D402|fc=1
+test_cases:
+- expected_values:
+    2008_VSS_6A8: 0
+  response: 6880562D4020000
+- expected_values:
+    2008_VSS_6A8: 69.96875
+  response: 6880562D40222FC
+- expected_values:
+    2008_VSS_6A8: 93.78906
+  response: 6880562D4022EE5

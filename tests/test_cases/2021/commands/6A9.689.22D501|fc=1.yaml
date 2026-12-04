@@ -1,0 +1,26 @@
+command_id: 6A9.689.22D501|fc=1
+test_cases:
+- expected_values:
+    2008_ENGAGED_GEAR_6A9: 0
+  response: 6890462D50100
+- expected_values:
+    2008_ENGAGED_GEAR_6A9: 1
+  response: 6890462D50101
+- expected_values:
+    2008_ENGAGED_GEAR_6A9: 2
+  response: 6890462D50102
+- expected_values:
+    2008_ENGAGED_GEAR_6A9: 3
+  response: 6890462D50103
+- expected_values:
+    2008_ENGAGED_GEAR_6A9: 4
+  response: 6890462D50104
+- expected_values:
+    2008_ENGAGED_GEAR_6A9: 5
+  response: 6890462D50105
+- expected_values:
+    2008_ENGAGED_GEAR_6A9: 6
+  response: 6890462D50106
+- expected_values:
+    2008_ENGAGED_GEAR_6A9: 7
+  response: 6890462D50107

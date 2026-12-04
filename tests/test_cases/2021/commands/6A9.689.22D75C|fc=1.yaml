@@ -1,0 +1,5 @@
+command_id: 6A9.689.22D75C|fc=1
+test_cases:
+- expected_values:
+    2008_NUM_GEAR_ENGAGEMENTS_8: 4223
+  response: 6890762D75C0000107F

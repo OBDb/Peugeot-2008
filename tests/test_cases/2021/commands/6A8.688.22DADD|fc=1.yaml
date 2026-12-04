@@ -1,0 +1,5 @@
+command_id: 6A8.688.22DADD|fc=1
+test_cases:
+- expected_values:
+    2008_LOCK_STAT: 0
+  response: 6880462DADD00

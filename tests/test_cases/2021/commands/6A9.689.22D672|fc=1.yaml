@@ -1,0 +1,11 @@
+command_id: 6A9.689.22D672|fc=1
+test_cases:
+- expected_values:
+    2008_CLU_RELEASE_ST_STOP: 0
+  response: 6890462D67200
+- expected_values:
+    2008_CLU_RELEASE_ST_STOP: 1
+  response: 6890462D67201
+- expected_values:
+    2008_CLU_RELEASE_ST_STOP: 2
+  response: 6890462D67202

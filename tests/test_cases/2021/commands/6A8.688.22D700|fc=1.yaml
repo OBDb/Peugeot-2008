@@ -1,0 +1,5 @@
+command_id: 6A8.688.22D700|fc=1
+test_cases:
+- expected_values:
+    2008_VACUUM_PRESENT_BRAKE: 0
+  response: 6880462D70000

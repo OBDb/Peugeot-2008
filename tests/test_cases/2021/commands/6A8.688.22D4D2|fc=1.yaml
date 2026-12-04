@@ -1,0 +1,11 @@
+command_id: 6A8.688.22D4D2|fc=1
+test_cases:
+- expected_values:
+    2008_INDICATED_ENG_TQ: 0
+  response: 6880562D4D20000
+- expected_values:
+    2008_INDICATED_ENG_TQ: 15.875
+  response: 6880562D4D200FE
+- expected_values:
+    2008_INDICATED_ENG_TQ: 233.0625
+  response: 6880562D4D20E91

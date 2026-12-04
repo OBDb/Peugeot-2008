@@ -1,0 +1,14 @@
+command_id: 6A9.689.22D651|fc=1
+test_cases:
+- expected_values:
+    2008_AUTOMATIC_TRANS_INPUT_SHFT_MODE: 186
+  response: 6890562D651005D
+- expected_values:
+    2008_AUTOMATIC_TRANS_INPUT_SHFT_MODE: 1958
+  response: 6890562D65103D3
+- expected_values:
+    2008_AUTOMATIC_TRANS_INPUT_SHFT_MODE: 2052
+  response: 6890562D6510402
+- expected_values:
+    2008_AUTOMATIC_TRANS_INPUT_SHFT_MODE: 2846
+  response: 6890562D651058F

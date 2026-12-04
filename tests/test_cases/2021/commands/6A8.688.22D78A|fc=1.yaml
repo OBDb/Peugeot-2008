@@ -1,0 +1,11 @@
+command_id: 6A8.688.22D78A|fc=1
+test_cases:
+- expected_values:
+    2008_SERVICE_BAT_V: 13.92969
+  response: 6880562D78A06F7
+- expected_values:
+    2008_SERVICE_BAT_V: 13.98438
+  response: 6880562D78A06FE
+- expected_values:
+    2008_SERVICE_BAT_V: 14
+  response: 6880562D78A0700

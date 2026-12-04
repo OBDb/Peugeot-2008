@@ -1,0 +1,11 @@
+command_id: 6A9.689.22D759|fc=1
+test_cases:
+- expected_values:
+    2008_NUM_ACTIVATIONS_C4: 2962389
+  response: 6890762D759002D33D5
+- expected_values:
+    2008_NUM_ACTIVATIONS_C4: 2962446
+  response: 6890762D759002D340E
+- expected_values:
+    2008_NUM_ACTIVATIONS_C4: 2962684
+  response: 6890762D759002D34FC

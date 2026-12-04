@@ -1,0 +1,5 @@
+command_id: 6A8.688.22D70A|fc=1
+test_cases:
+- expected_values:
+    2008_AUTOMATIC_RESTART_REQ_BSI: 0
+  response: 6880462D70A00

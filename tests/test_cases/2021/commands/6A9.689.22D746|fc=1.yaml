@@ -1,0 +1,11 @@
+command_id: 6A9.689.22D746|fc=1
+test_cases:
+- expected_values:
+    2008_NUM_ACTIVATIONS_TQ: 856732
+  response: 6890762D746000D129C
+- expected_values:
+    2008_NUM_ACTIVATIONS_TQ: 856827
+  response: 6890762D746000D12FB
+- expected_values:
+    2008_NUM_ACTIVATIONS_TQ: 856834
+  response: 6890762D746000D1302

@@ -1,0 +1,14 @@
+command_id: 6A9.689.22D623|fc=1
+test_cases:
+- expected_values:
+    2008_MEAS_CURRENT_P_B2: 90
+  response: 6890462D62309
+- expected_values:
+    2008_MEAS_CURRENT_P_B2: 100
+  response: 6890462D6230A
+- expected_values:
+    2008_MEAS_CURRENT_P_B2: 130
+  response: 6890462D6230D
+- expected_values:
+    2008_MEAS_CURRENT_P_B2: 320
+  response: 6890462D62320

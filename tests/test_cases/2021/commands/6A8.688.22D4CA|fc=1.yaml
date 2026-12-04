@@ -1,0 +1,14 @@
+command_id: 6A8.688.22D4CA|fc=1
+test_cases:
+- expected_values:
+    2008_DATE: 6768789.8
+  response: 6880762D4CA0408D5DA
+- expected_values:
+    2008_DATE: 6769023.8
+  response: 6880762D4CA0408DEFE
+- expected_values:
+    2008_DATE: 6769837.8
+  response: 6880762D4CA0408FECA
+- expected_values:
+    2008_DATE: 6769868.8
+  response: 6880762D4CA04090000

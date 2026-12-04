@@ -1,0 +1,29 @@
+command_id: 6A9.689.22D621|fc=1
+test_cases:
+- expected_values:
+    2008_MEAS_CURRENT_P_C4: 90
+  response: 6890462D62109
+- expected_values:
+    2008_MEAS_CURRENT_P_C4: 100
+  response: 6890462D6210A
+- expected_values:
+    2008_MEAS_CURRENT_P_C4: 360
+  response: 6890462D62124
+- expected_values:
+    2008_MEAS_CURRENT_P_C4: 380
+  response: 6890462D62126
+- expected_values:
+    2008_MEAS_CURRENT_P_C4: 420
+  response: 6890462D6212A
+- expected_values:
+    2008_MEAS_CURRENT_P_C4: 430
+  response: 6890462D6212B
+- expected_values:
+    2008_MEAS_CURRENT_P_C4: 440
+  response: 6890462D6212C
+- expected_values:
+    2008_MEAS_CURRENT_P_C4: 450
+  response: 6890462D6212D
+- expected_values:
+    2008_MEAS_CURRENT_P_C4: 470
+  response: 6890462D6212F

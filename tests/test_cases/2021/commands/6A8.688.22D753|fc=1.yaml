@@ -1,0 +1,8 @@
+command_id: 6A8.688.22D753|fc=1
+test_cases:
+- expected_values:
+    2008_DURING_GEN_LOAD: 5
+  response: 6880462D75305
+- expected_values:
+    2008_DURING_GEN_LOAD: 13
+  response: 6880462D7530D

@@ -1,0 +1,5 @@
+command_id: 6A8.688.22D477|fc=1
+test_cases:
+- expected_values:
+    2008_ENG_STOP_TIME: 18548
+  response: 6880762D47700004874
