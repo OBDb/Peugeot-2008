@@ -1,0 +1,17 @@
+command_id: 6A9.689.22D508|fc=1
+test_cases:
+- expected_values:
+    2008_AUTOMATIC_TRANS_TQ: -6
+  response: 6890462D5082F
+- expected_values:
+    2008_AUTOMATIC_TRANS_TQ: 12
+  response: 6890462D50838
+- expected_values:
+    2008_AUTOMATIC_TRANS_TQ: 48
+  response: 6890462D5084A
+- expected_values:
+    2008_AUTOMATIC_TRANS_TQ: 70
+  response: 6890462D50855
+- expected_values:
+    2008_AUTOMATIC_TRANS_TQ: 408
+  response: 6890462D508FE

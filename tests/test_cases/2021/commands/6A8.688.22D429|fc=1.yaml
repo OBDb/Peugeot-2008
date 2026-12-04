@@ -1,0 +1,14 @@
+command_id: 6A8.688.22D429|fc=1
+test_cases:
+- expected_values:
+    2008_OIL_P: 17.993
+  response: 6880562D4294649
+- expected_values:
+    2008_OIL_P: 18.178
+  response: 6880562D4294702
+- expected_values:
+    2008_OIL_P: 19.442
+  response: 6880562D4294BF2
+- expected_values:
+    2008_OIL_P: 25.147
+  response: 6880562D429623B

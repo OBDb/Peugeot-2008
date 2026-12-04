@@ -1,0 +1,8 @@
+command_id: 6A9.689.22D60B|fc=1
+test_cases:
+- expected_values:
+    2008_MEAS_CURRENT: 0
+  response: 6890462D60B00
+- expected_values:
+    2008_MEAS_CURRENT: 10
+  response: 6890462D60B01

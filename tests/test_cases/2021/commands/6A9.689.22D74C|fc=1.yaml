@@ -1,0 +1,17 @@
+command_id: 6A9.689.22D74C|fc=1
+test_cases:
+- expected_values:
+    2008_NUM_GEAR_ENGAGEMENTS_6: 36932
+  response: 6890762D74C00009044
+- expected_values:
+    2008_NUM_GEAR_ENGAGEMENTS_6: 36933
+  response: 6890762D74C00009045
+- expected_values:
+    2008_NUM_GEAR_ENGAGEMENTS_6: 36934
+  response: 6890762D74C00009046
+- expected_values:
+    2008_NUM_GEAR_ENGAGEMENTS_6: 36935
+  response: 6890762D74C00009047
+- expected_values:
+    2008_NUM_GEAR_ENGAGEMENTS_6: 36936
+  response: 6890762D74C00009048

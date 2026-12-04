@@ -1,0 +1,5 @@
+command_id: 6A8.688.22D4AA|fc=1
+test_cases:
+- expected_values:
+    2008_SET_SPD_ELEC_COOLING: 0
+  response: 6880462D4AA00

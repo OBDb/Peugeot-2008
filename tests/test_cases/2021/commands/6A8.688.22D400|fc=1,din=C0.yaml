@@ -1,0 +1,14 @@
+command_id: 6A8.688.22D400|fc=1,din=C0
+test_cases:
+- expected_values:
+    2008_RPM: 736
+  response: 6880562D40002E0
+- expected_values:
+    2008_RPM: 758
+  response: 6880562D40002F6
+- expected_values:
+    2008_RPM: 1811
+  response: 6880562D4000713
+- expected_values:
+    2008_RPM: 2158
+  response: 6880562D400086E

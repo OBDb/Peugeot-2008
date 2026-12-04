@@ -1,0 +1,17 @@
+command_id: 6A9.689.22D506|fc=1
+test_cases:
+- expected_values:
+    2008_MAX_ALLOWABLE_TQ: 10
+  response: 6890462D50637
+- expected_values:
+    2008_MAX_ALLOWABLE_TQ: 12
+  response: 6890462D50638
+- expected_values:
+    2008_MAX_ALLOWABLE_TQ: 14
+  response: 6890462D50639
+- expected_values:
+    2008_MAX_ALLOWABLE_TQ: 74
+  response: 6890462D50657
+- expected_values:
+    2008_MAX_ALLOWABLE_TQ: 408
+  response: 6890462D506FE

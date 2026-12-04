@@ -1,0 +1,11 @@
+command_id: 6A9.689.22D533|fc=1
+test_cases:
+- expected_values:
+    2008_AVG_SPD_FRONT_WHEELS: 0
+  response: 6890562D5330000
+- expected_values:
+    2008_AVG_SPD_FRONT_WHEELS: 10.18
+  response: 6890562D53303FA
+- expected_values:
+    2008_AVG_SPD_FRONT_WHEELS: 79.78
+  response: 6890562D5331F2A

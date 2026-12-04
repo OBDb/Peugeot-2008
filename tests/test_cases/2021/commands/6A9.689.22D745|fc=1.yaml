@@ -1,0 +1,32 @@
+command_id: 6A9.689.22D745|fc=1
+test_cases:
+- expected_values:
+    2008_NUM_ACTIVATIONS_B1: 198897
+  response: 6890762D745000308F1
+- expected_values:
+    2008_NUM_ACTIVATIONS_B1: 198898
+  response: 6890762D745000308F2
+- expected_values:
+    2008_NUM_ACTIVATIONS_B1: 198899
+  response: 6890762D745000308F3
+- expected_values:
+    2008_NUM_ACTIVATIONS_B1: 198900
+  response: 6890762D745000308F4
+- expected_values:
+    2008_NUM_ACTIVATIONS_B1: 198901
+  response: 6890762D745000308F5
+- expected_values:
+    2008_NUM_ACTIVATIONS_B1: 198903
+  response: 6890762D745000308F7
+- expected_values:
+    2008_NUM_ACTIVATIONS_B1: 198904
+  response: 6890762D745000308F8
+- expected_values:
+    2008_NUM_ACTIVATIONS_B1: 198905
+  response: 6890762D745000308F9
+- expected_values:
+    2008_NUM_ACTIVATIONS_B1: 198906
+  response: 6890762D745000308FA
+- expected_values:
+    2008_NUM_ACTIVATIONS_B1: 198907
+  response: 6890762D745000308FB

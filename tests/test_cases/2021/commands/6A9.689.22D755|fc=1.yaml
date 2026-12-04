@@ -1,0 +1,11 @@
+command_id: 6A9.689.22D755|fc=1
+test_cases:
+- expected_values:
+    2008_NUM_SHIFT_SOLENOID_OPERATED_SC5: 18457
+  response: 6890762D75500004819
+- expected_values:
+    2008_NUM_SHIFT_SOLENOID_OPERATED_SC5: 18458
+  response: 6890762D7550000481A
+- expected_values:
+    2008_NUM_SHIFT_SOLENOID_OPERATED_SC5: 18459
+  response: 6890762D7550000481B

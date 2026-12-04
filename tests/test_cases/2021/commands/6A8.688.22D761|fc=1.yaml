@@ -1,0 +1,5 @@
+command_id: 6A8.688.22D761|fc=1
+test_cases:
+- expected_values:
+    2008_RETURN_STARTER_ENG: 2
+  response: 6880462D76102

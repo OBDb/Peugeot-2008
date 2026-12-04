@@ -1,0 +1,8 @@
+command_id: 6A9.689.22D711|fc=1
+test_cases:
+- expected_values:
+    2008_VSS_6A9_6A9: 0
+  response: 6890462D71100
+- expected_values:
+    2008_VSS_6A9_6A9: 80
+  response: 6890462D71150

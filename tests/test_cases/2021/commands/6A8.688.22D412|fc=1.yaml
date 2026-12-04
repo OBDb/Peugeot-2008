@@ -1,0 +1,5 @@
+command_id: 6A8.688.22D412|fc=1
+test_cases:
+- expected_values:
+    2008_STAT_INTERNAL_IGN: 5
+  response: 6880462D41205

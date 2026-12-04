@@ -1,0 +1,8 @@
+command_id: 6A8.688.22D43B|fc=1,din=C0
+test_cases:
+- expected_values:
+    2008_OIL_P_REGULATION: 60
+  response: 6880562D43B0258
+- expected_values:
+    2008_OIL_P_REGULATION: 64.7
+  response: 6880562D43B0287

@@ -1,0 +1,8 @@
+command_id: 6A9.689.22D552|fc=1
+test_cases:
+- expected_values:
+    2008_AAT_6A9: 18
+  response: 6890462D55274
+- expected_values:
+    2008_AAT_6A9: 18.5
+  response: 6890462D55275

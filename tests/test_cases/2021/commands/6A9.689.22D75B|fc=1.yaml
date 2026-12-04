@@ -1,0 +1,8 @@
+command_id: 6A9.689.22D75B|fc=1
+test_cases:
+- expected_values:
+    2008_NUM_ACTIVATIONS_GEAR_7: 13211
+  response: 6890762D75B0000339B
+- expected_values:
+    2008_NUM_ACTIVATIONS_GEAR_7: 13212
+  response: 6890762D75B0000339C

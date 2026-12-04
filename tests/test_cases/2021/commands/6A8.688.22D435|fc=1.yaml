@@ -1,0 +1,8 @@
+command_id: 6A8.688.22D435|fc=1
+test_cases:
+- expected_values:
+    2008_COMPUTER_T: 36
+  response: 6880562D4350024
+- expected_values:
+    2008_COMPUTER_T: 53
+  response: 6880562D4350035

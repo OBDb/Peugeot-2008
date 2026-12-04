@@ -1,0 +1,32 @@
+command_id: 6A9.689.22D747|fc=1
+test_cases:
+- expected_values:
+    2008_NUM_GEAR_ENGAGEMENTS_1: 85003
+  response: 6890762D74700014C0B
+- expected_values:
+    2008_NUM_GEAR_ENGAGEMENTS_1: 85004
+  response: 6890762D74700014C0C
+- expected_values:
+    2008_NUM_GEAR_ENGAGEMENTS_1: 85005
+  response: 6890762D74700014C0D
+- expected_values:
+    2008_NUM_GEAR_ENGAGEMENTS_1: 85006
+  response: 6890762D74700014C0E
+- expected_values:
+    2008_NUM_GEAR_ENGAGEMENTS_1: 85007
+  response: 6890762D74700014C0F
+- expected_values:
+    2008_NUM_GEAR_ENGAGEMENTS_1: 85008
+  response: 6890762D74700014C10
+- expected_values:
+    2008_NUM_GEAR_ENGAGEMENTS_1: 85009
+  response: 6890762D74700014C11
+- expected_values:
+    2008_NUM_GEAR_ENGAGEMENTS_1: 85010
+  response: 6890762D74700014C12
+- expected_values:
+    2008_NUM_GEAR_ENGAGEMENTS_1: 85011
+  response: 6890762D74700014C13
+- expected_values:
+    2008_NUM_GEAR_ENGAGEMENTS_1: 85013
+  response: 6890762D74700014C15

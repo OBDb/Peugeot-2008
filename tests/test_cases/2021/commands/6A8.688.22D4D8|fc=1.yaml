@@ -1,0 +1,5 @@
+command_id: 6A8.688.22D4D8|fc=1
+test_cases:
+- expected_values:
+    2008_CNT_NUM_RE: 3444
+  response: 6880562D4D80D74

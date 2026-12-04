@@ -1,0 +1,17 @@
+command_id: 6A8.688.22D497|fc=1
+test_cases:
+- expected_values:
+    2008_BAT_CURRENT: 0.3623
+  response: 6880762D49700000173
+- expected_values:
+    2008_BAT_CURRENT: 1.24023
+  response: 6880762D497000004F6
+- expected_values:
+    2008_BAT_CURRENT: 1.25
+  response: 6880762D49700000500
+- expected_values:
+    2008_BAT_CURRENT: -0.95508
+  response: 6880762D497FFFFFC2E
+- expected_values:
+    2008_BAT_CURRENT: -0.2373
+  response: 6880762D497FFFFFF0D

@@ -1,0 +1,5 @@
+command_id: 6A8.688.22D726|fc=1
+test_cases:
+- expected_values:
+    2008_STOP_START_SWITCH: 0
+  response: 6880462D72600

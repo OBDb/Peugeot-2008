@@ -1,0 +1,17 @@
+command_id: 6A9.689.22D801|fc=1
+test_cases:
+- expected_values:
+    2008_VEH_HOUR_METER: 6768795.7
+  response: 6890762D8010408D615
+- expected_values:
+    2008_VEH_HOUR_METER: 6769587.2
+  response: 6890762D8010408F500
+- expected_values:
+    2008_VEH_HOUR_METER: 6769855.7
+  response: 6890762D8010408FF7D
+- expected_values:
+    2008_VEH_HOUR_METER: 6769888.2
+  response: 6890762D801040900C2
+- expected_values:
+    2008_VEH_HOUR_METER: 6769945.1
+  response: 6890762D801040902FB

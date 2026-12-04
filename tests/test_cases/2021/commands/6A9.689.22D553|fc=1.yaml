@@ -1,0 +1,14 @@
+command_id: 6A9.689.22D553|fc=1
+test_cases:
+- expected_values:
+    2008_ENG_OP_MODE: 734
+  response: 6890562D55316F0
+- expected_values:
+    2008_ENG_OP_MODE: 1698
+  response: 6890562D5533510
+- expected_values:
+    2008_ENG_OP_MODE: 1727
+  response: 6890562D55335F8
+- expected_values:
+    2008_ENG_OP_MODE: 2809
+  response: 6890562D55357C8

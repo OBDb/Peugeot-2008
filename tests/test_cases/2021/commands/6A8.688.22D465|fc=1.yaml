@@ -1,0 +1,8 @@
+command_id: 6A8.688.22D465|fc=1
+test_cases:
+- expected_values:
+    2008_ATMOSPHERIC_P: 12730
+  response: 6880562D46531BA
+- expected_values:
+    2008_ATMOSPHERIC_P: 12780
+  response: 6880562D46531EC

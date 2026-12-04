@@ -1,0 +1,8 @@
+command_id: 6A8.688.22D4E2|fc=1
+test_cases:
+- expected_values:
+    2008_ESTIMATED_TQ: 9.875
+  response: 6880562D4E2009E
+- expected_values:
+    2008_ESTIMATED_TQ: 13.375
+  response: 6880562D4E200D6
