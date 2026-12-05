@@ -1,26 +1,8 @@
 command_id: 6A8.688.22D467|fc=1
 test_cases:
 - expected_values:
-    2008_SERVICE_BAT_CHG_STAT: 90.0625
-  response: 6880562D46705A1
+    2008_SERVICE_BAT_CHG_STAT: 88.6875
+  response: 6880562D467058B
 - expected_values:
-    2008_SERVICE_BAT_CHG_STAT: 90.6875
-  response: 6880562D46705AB
-- expected_values:
-    2008_SERVICE_BAT_CHG_STAT: 90.75
-  response: 6880562D46705AC
-- expected_values:
-    2008_SERVICE_BAT_CHG_STAT: 90.875
-  response: 6880562D46705AE
-- expected_values:
-    2008_SERVICE_BAT_CHG_STAT: 91
-  response: 6880562D46705B0
-- expected_values:
-    2008_SERVICE_BAT_CHG_STAT: 91.0625
-  response: 6880562D46705B1
-- expected_values:
-    2008_SERVICE_BAT_CHG_STAT: 91.1875
-  response: 6880562D46705B3
-- expected_values:
-    2008_SERVICE_BAT_CHG_STAT: 91.375
-  response: 6880562D46705B6
+    2008_SERVICE_BAT_CHG_STAT: 91.75
+  response: 6880562D46705BC

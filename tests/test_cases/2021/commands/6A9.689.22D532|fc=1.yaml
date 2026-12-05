@@ -4,8 +4,8 @@ test_cases:
     2008_RR_WHL_SPD: 0
   response: 6890562D5320000
 - expected_values:
-    2008_RR_WHL_SPD: 69.05
-  response: 6890562D5321AF9
+    2008_RR_WHL_SPD: 53.75
+  response: 6890562D53214FF
 - expected_values:
-    2008_RR_WHL_SPD: 79.11
-  response: 6890562D5321EE7
+    2008_RR_WHL_SPD: 108.92
+  response: 6890562D5322A8C

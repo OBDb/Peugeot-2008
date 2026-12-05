@@ -1,8 +1,8 @@
 command_id: 6A9.689.22D550|fc=1
 test_cases:
 - expected_values:
-    2008_AUTOMATIC_ATF_T: 48
-  response: 6890462D55058
+    2008_AUTOMATIC_ATF_T: 23
+  response: 6890462D5503F
 - expected_values:
     2008_AUTOMATIC_ATF_T: 87
   response: 6890462D5507F

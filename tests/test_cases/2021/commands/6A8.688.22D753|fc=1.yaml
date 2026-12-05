@@ -4,5 +4,14 @@ test_cases:
     2008_DURING_GEN_LOAD: 5
   response: 6880462D75305
 - expected_values:
+    2008_DURING_GEN_LOAD: 6
+  response: 6880462D75306
+- expected_values:
+    2008_DURING_GEN_LOAD: 7
+  response: 6880462D75307
+- expected_values:
+    2008_DURING_GEN_LOAD: 12
+  response: 6880462D7530C
+- expected_values:
     2008_DURING_GEN_LOAD: 13
   response: 6880462D7530D

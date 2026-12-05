@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     2008_NUM_LINE_P_CTRL: 20491
   response: 6890762D7510000500B
+- expected_values:
+    2008_NUM_LINE_P_CTRL: 20493
+  response: 6890762D7510000500D

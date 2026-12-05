@@ -1,11 +1,14 @@
 command_id: 6A8.688.22D4E3|fc=1
 test_cases:
 - expected_values:
-    2008_TQ_CORRESPONDING: 12.5625
-  response: 6880562D4E300C9
+    2008_TQ_CORRESPONDING: 1.8125
+  response: 6880562D4E3001D
 - expected_values:
-    2008_TQ_CORRESPONDING: -16.125
-  response: 6880562D4E3FEFE
+    2008_TQ_CORRESPONDING: 95.9375
+  response: 6880562D4E305FF
+- expected_values:
+    2008_TQ_CORRESPONDING: -32
+  response: 6880562D4E3FE00
 - expected_values:
     2008_TQ_CORRESPONDING: -15.875
   response: 6880562D4E3FF02

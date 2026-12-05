@@ -4,11 +4,14 @@ test_cases:
     2008_DATE: 6768789.8
   response: 6880762D4CA0408D5DA
 - expected_values:
-    2008_DATE: 6769023.8
-  response: 6880762D4CA0408DEFE
-- expected_values:
-    2008_DATE: 6769837.8
-  response: 6880762D4CA0408FECA
-- expected_values:
     2008_DATE: 6769868.8
   response: 6880762D4CA04090000
+- expected_values:
+    2008_DATE: 6813132.7
+  response: 6880762D4CA040F99FF
+- expected_values:
+    2008_DATE: 6815724.6
+  response: 6880762D4CA040FFF3E
+- expected_values:
+    2008_DATE: 6815753.6
+  response: 6880762D4CA04100060

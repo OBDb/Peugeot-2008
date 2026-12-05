@@ -4,11 +4,11 @@ test_cases:
     2008_RPM: 736
   response: 6880562D40002E0
 - expected_values:
-    2008_RPM: 758
-  response: 6880562D40002F6
+    2008_RPM: 1783
+  response: 6880562D40006F7
 - expected_values:
-    2008_RPM: 1811
-  response: 6880562D4000713
+    2008_RPM: 1792
+  response: 6880562D4000700
 - expected_values:
-    2008_RPM: 2158
-  response: 6880562D400086E
+    2008_RPM: 3697
+  response: 6880562D4000E71

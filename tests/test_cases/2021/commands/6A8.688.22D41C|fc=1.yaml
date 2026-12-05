@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     2008_AC_COMP_CURRENT: 0
   response: 6880462D41C00
+- expected_values:
+    2008_AC_COMP_CURRENT: 1550
+  response: 6880462D41C3E

@@ -1,8 +1,8 @@
 command_id: 6A8.688.22D728|fc=1
 test_cases:
 - expected_values:
-    2008_TQ_SUPPLIED_OR_TAKEN: 0.9375
-  response: 6880562D728000F
+    2008_TQ_SUPPLIED_OR_TAKEN: 0.4375
+  response: 6880562D7280007
 - expected_values:
-    2008_TQ_SUPPLIED_OR_TAKEN: 2.6875
-  response: 6880562D728002B
+    2008_TQ_SUPPLIED_OR_TAKEN: 4.8125
+  response: 6880562D728004D

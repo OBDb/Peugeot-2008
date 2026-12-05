@@ -4,14 +4,5 @@ test_cases:
     2008_CTRL_CURRENT_P_C3: 100
   response: 6890462D6140A
 - expected_values:
-    2008_CTRL_CURRENT_P_C3: 310
-  response: 6890462D6141F
-- expected_values:
-    2008_CTRL_CURRENT_P_C3: 380
-  response: 6890462D61426
-- expected_values:
-    2008_CTRL_CURRENT_P_C3: 390
-  response: 6890462D61427
-- expected_values:
-    2008_CTRL_CURRENT_P_C3: 430
-  response: 6890462D6142B
+    2008_CTRL_CURRENT_P_C3: 480
+  response: 6890462D61430

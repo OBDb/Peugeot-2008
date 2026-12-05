@@ -4,11 +4,11 @@ test_cases:
     2008_AC_P: 9.743
   response: 6880562D421260F
 - expected_values:
-    2008_AC_P: 10.247
-  response: 6880562D4212807
-- expected_values:
     2008_AC_P: 10.75
   response: 6880562D42129FE
 - expected_values:
-    2008_AC_P: 14.476
-  response: 6880562D421388C
+    2008_AC_P: 10.752
+  response: 6880562D4212A00
+- expected_values:
+    2008_AC_P: 21.963
+  response: 6880562D42155CB

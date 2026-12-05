@@ -1,20 +1,8 @@
 command_id: 6A9.689.22D551|fc=1
 test_cases:
 - expected_values:
-    2008_COMPUTER_POWER_SUP_V: 13.7
-  response: 6890462D55189
-- expected_values:
-    2008_COMPUTER_POWER_SUP_V: 13.8
-  response: 6890462D5518A
-- expected_values:
-    2008_COMPUTER_POWER_SUP_V: 13.9
-  response: 6890462D5518B
-- expected_values:
-    2008_COMPUTER_POWER_SUP_V: 14
-  response: 6890462D5518C
-- expected_values:
-    2008_COMPUTER_POWER_SUP_V: 14.1
-  response: 6890462D5518D
+    2008_COMPUTER_POWER_SUP_V: 12
+  response: 6890462D55178
 - expected_values:
     2008_COMPUTER_POWER_SUP_V: 14.8
   response: 6890462D55194

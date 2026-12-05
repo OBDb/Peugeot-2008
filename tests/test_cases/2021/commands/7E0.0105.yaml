@@ -1,8 +1,8 @@
 command_id: 7E0.0105
 test_cases:
 - expected_values:
-    ECT: 63
-  response: '7E803410567'
+    ECT: 46
+  response: '7E803410556'
 - expected_values:
-    ECT: 88
-  response: '7E803410580'
+    ECT: 105
+  response: '7E803410591'

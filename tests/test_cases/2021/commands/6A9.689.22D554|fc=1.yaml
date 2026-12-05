@@ -1,8 +1,8 @@
 command_id: 6A9.689.22D554|fc=1
 test_cases:
 - expected_values:
-    2008_REAL_ENG_TQ: -20
-  response: 6890462D55428
+    2008_REAL_ENG_TQ: -28
+  response: 6890462D55424
 - expected_values:
     2008_REAL_ENG_TQ: 198
   response: 6890462D55495

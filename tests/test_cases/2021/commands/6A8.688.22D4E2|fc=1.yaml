@@ -4,5 +4,8 @@ test_cases:
     2008_ESTIMATED_TQ: 9.875
   response: 6880562D4E2009E
 - expected_values:
-    2008_ESTIMATED_TQ: 13.375
-  response: 6880562D4E200D6
+    2008_ESTIMATED_TQ: 15.125
+  response: 6880562D4E200F2
+- expected_values:
+    2008_ESTIMATED_TQ: 17.25
+  response: 6880562D4E20114

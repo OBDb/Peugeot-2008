@@ -1,8 +1,8 @@
 command_id: 6A9.689.22D507|fc=1
 test_cases:
 - expected_values:
-    2008_DRIVER_REQ_TQ: -16
-  response: 6890462D5072A
+    2008_DRIVER_REQ_TQ: -30
+  response: 6890462D50723
 - expected_values:
-    2008_DRIVER_REQ_TQ: 102
-  response: 6890462D50765
+    2008_DRIVER_REQ_TQ: 232
+  response: 6890462D507A6

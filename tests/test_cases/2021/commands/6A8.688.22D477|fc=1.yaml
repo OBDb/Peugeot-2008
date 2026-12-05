@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     2008_ENG_STOP_TIME: 18548
   response: 6880762D47700004874
+- expected_values:
+    2008_ENG_STOP_TIME: 41818
+  response: 6880762D4770000A35A

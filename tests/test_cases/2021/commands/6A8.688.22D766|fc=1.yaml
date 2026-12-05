@@ -1,6 +1,9 @@
 command_id: 6A8.688.22D766|fc=1
 test_cases:
 - expected_values:
+    2008_SET_V_STORAGE_BAT: 12.30469
+  response: 6880562D7660627
+- expected_values:
     2008_SET_V_STORAGE_BAT: 14.10156
   response: 6880562D766070D
 - expected_values:

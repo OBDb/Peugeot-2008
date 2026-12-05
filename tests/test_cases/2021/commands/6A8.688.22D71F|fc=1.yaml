@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     2008_STARTER_ACTIVATION: 11509
   response: 6880762D71F00002CF5
+- expected_values:
+    2008_STARTER_ACTIVATION: 11510
+  response: 6880762D71F00002CF6

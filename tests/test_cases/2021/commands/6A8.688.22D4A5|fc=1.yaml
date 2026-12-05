@@ -1,23 +1,8 @@
 command_id: 6A8.688.22D4A5|fc=1
 test_cases:
 - expected_values:
-    2008_ALTERNATOR_LOAD: 10
-  response: 6880462D4A50A
+    2008_ALTERNATOR_LOAD: 0
+  response: 6880462D4A500
 - expected_values:
-    2008_ALTERNATOR_LOAD: 13
-  response: 6880462D4A50D
-- expected_values:
-    2008_ALTERNATOR_LOAD: 16
-  response: 6880462D4A510
-- expected_values:
-    2008_ALTERNATOR_LOAD: 19
-  response: 6880462D4A513
-- expected_values:
-    2008_ALTERNATOR_LOAD: 23
-  response: 6880462D4A517
-- expected_values:
-    2008_ALTERNATOR_LOAD: 26
-  response: 6880462D4A51A
-- expected_values:
-    2008_ALTERNATOR_LOAD: 29
-  response: 6880462D4A51D
+    2008_ALTERNATOR_LOAD: 42
+  response: 6880462D4A52A

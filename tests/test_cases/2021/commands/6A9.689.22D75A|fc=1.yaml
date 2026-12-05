@@ -9,3 +9,24 @@ test_cases:
 - expected_values:
     2008_NUM_ACTIVATIONS_B2: 123440
   response: 6890762D75A0001E230
+- expected_values:
+    2008_NUM_ACTIVATIONS_B2: 123441
+  response: 6890762D75A0001E231
+- expected_values:
+    2008_NUM_ACTIVATIONS_B2: 123442
+  response: 6890762D75A0001E232
+- expected_values:
+    2008_NUM_ACTIVATIONS_B2: 123445
+  response: 6890762D75A0001E235
+- expected_values:
+    2008_NUM_ACTIVATIONS_B2: 123446
+  response: 6890762D75A0001E236
+- expected_values:
+    2008_NUM_ACTIVATIONS_B2: 123447
+  response: 6890762D75A0001E237
+- expected_values:
+    2008_NUM_ACTIVATIONS_B2: 123449
+  response: 6890762D75A0001E239
+- expected_values:
+    2008_NUM_ACTIVATIONS_B2: 123450
+  response: 6890762D75A0001E23A
