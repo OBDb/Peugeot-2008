@@ -4,5 +4,5 @@ test_cases:
     2008_MEAS_CURRENT_P_B1: 80
   response: 6890462D60908
 - expected_values:
-    2008_MEAS_CURRENT_P_B1: 420
-  response: 6890462D6092A
+    2008_MEAS_CURRENT_P_B1: 440
+  response: 6890462D6092C

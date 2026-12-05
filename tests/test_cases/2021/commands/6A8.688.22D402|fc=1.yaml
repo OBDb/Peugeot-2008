@@ -4,8 +4,8 @@ test_cases:
     2008_VSS_6A8: 0
   response: 6880562D4020000
 - expected_values:
-    2008_VSS_6A8: 69.96875
-  response: 6880562D40222FC
+    2008_VSS_6A8: 79.98438
+  response: 6880562D40227FE
 - expected_values:
-    2008_VSS_6A8: 93.78906
-  response: 6880562D4022EE5
+    2008_VSS_6A8: 112.77344
+  response: 6880562D4023863

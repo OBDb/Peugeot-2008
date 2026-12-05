@@ -4,5 +4,5 @@ test_cases:
     2008_TQ_CONV_LOCK_UP_P: 100
   response: 6890462D6040A
 - expected_values:
-    2008_TQ_CONV_LOCK_UP_P: 700
-  response: 6890462D60446
+    2008_TQ_CONV_LOCK_UP_P: 830
+  response: 6890462D60453

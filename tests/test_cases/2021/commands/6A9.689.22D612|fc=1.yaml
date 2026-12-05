@@ -4,8 +4,20 @@ test_cases:
     2008_CTRL_CURRENT_P_C2: 100
   response: 6890462D6120A
 - expected_values:
+    2008_CTRL_CURRENT_P_C2: 330
+  response: 6890462D61221
+- expected_values:
     2008_CTRL_CURRENT_P_C2: 490
   response: 6890462D61231
+- expected_values:
+    2008_CTRL_CURRENT_P_C2: 640
+  response: 6890462D61240
+- expected_values:
+    2008_CTRL_CURRENT_P_C2: 650
+  response: 6890462D61241
+- expected_values:
+    2008_CTRL_CURRENT_P_C2: 660
+  response: 6890462D61242
 - expected_values:
     2008_CTRL_CURRENT_P_C2: 670
   response: 6890462D61243

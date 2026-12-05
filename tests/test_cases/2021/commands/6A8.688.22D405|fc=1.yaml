@@ -1,11 +1,11 @@
 command_id: 6A8.688.22D405|fc=1
 test_cases:
 - expected_values:
-    2008_ACCEL_PEDAL_SIG_1_V: 0.0168
-  response: 6880562D4050054
+    2008_ACCEL_PEDAL_SIG_1_V: 0.0166
+  response: 6880562D4050053
 - expected_values:
-    2008_ACCEL_PEDAL_SIG_1_V: 0.0466
-  response: 6880562D40500E9
+    2008_ACCEL_PEDAL_SIG_1_V: 0.0504
+  response: 6880562D40500FC
 - expected_values:
-    2008_ACCEL_PEDAL_SIG_1_V: 0.0524
-  response: 6880562D4050106
+    2008_ACCEL_PEDAL_SIG_1_V: 0.0512
+  response: 6880562D4050100

@@ -7,8 +7,8 @@ test_cases:
     2008_OIL_P_REFERENCE: 3.07
   response: 6880562D4640BFE
 - expected_values:
-    2008_OIL_P_REFERENCE: 3.076
-  response: 6880562D4640C04
+    2008_OIL_P_REFERENCE: 3.072
+  response: 6880562D4640C00
 - expected_values:
-    2008_OIL_P_REFERENCE: 4.021
-  response: 6880562D4640FB5
+    2008_OIL_P_REFERENCE: 4.806
+  response: 6880562D46412C6

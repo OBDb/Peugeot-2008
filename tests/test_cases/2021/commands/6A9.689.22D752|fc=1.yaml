@@ -9,3 +9,18 @@ test_cases:
 - expected_values:
     2008_NUM_SHIFT_SOLENOID: 46090
   response: 6890762D7520000B40A
+- expected_values:
+    2008_NUM_SHIFT_SOLENOID: 46092
+  response: 6890762D7520000B40C
+- expected_values:
+    2008_NUM_SHIFT_SOLENOID: 46093
+  response: 6890762D7520000B40D
+- expected_values:
+    2008_NUM_SHIFT_SOLENOID: 46094
+  response: 6890762D7520000B40E
+- expected_values:
+    2008_NUM_SHIFT_SOLENOID: 46095
+  response: 6890762D7520000B40F
+- expected_values:
+    2008_NUM_SHIFT_SOLENOID: 46096
+  response: 6890762D7520000B410

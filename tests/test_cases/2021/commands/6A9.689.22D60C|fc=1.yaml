@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     2008_SHIFT_SOLENOID_CTRL: 0
   response: 6890462D60C00
+- expected_values:
+    2008_SHIFT_SOLENOID_CTRL: 10
+  response: 6890462D60C01

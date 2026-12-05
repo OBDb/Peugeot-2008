@@ -7,8 +7,8 @@ test_cases:
     2008_OIL_P: 18.178
   response: 6880562D4294702
 - expected_values:
-    2008_OIL_P: 19.442
-  response: 6880562D4294BF2
+    2008_OIL_P: 18.94
+  response: 6880562D42949FC
 - expected_values:
-    2008_OIL_P: 25.147
-  response: 6880562D429623B
+    2008_OIL_P: 29.348
+  response: 6880562D42972A4

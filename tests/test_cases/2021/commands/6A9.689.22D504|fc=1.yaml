@@ -4,5 +4,8 @@ test_cases:
     2008_TQ_CONV_STAT: 0
   response: 6890462D50400
 - expected_values:
+    2008_TQ_CONV_STAT: 1
+  response: 6890462D50401
+- expected_values:
     2008_TQ_CONV_STAT: 2
   response: 6890462D50402

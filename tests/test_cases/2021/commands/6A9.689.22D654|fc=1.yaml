@@ -1,26 +1,8 @@
 command_id: 6A9.689.22D654|fc=1
 test_cases:
 - expected_values:
-    2008_TQ_CONV_SLIP_SPD: -256
-  response: 6890462D6547B
-- expected_values:
-    2008_TQ_CONV_SLIP_SPD: -64
-  response: 6890462D6547E
-- expected_values:
-    2008_TQ_CONV_SLIP_SPD: 0
-  response: 6890462D6547F
-- expected_values:
-    2008_TQ_CONV_SLIP_SPD: 64
-  response: 6890462D65480
-- expected_values:
-    2008_TQ_CONV_SLIP_SPD: 192
-  response: 6890462D65482
-- expected_values:
-    2008_TQ_CONV_SLIP_SPD: 512
-  response: 6890462D65487
-- expected_values:
-    2008_TQ_CONV_SLIP_SPD: 896
-  response: 6890462D6548D
+    2008_TQ_CONV_SLIP_SPD: -320
+  response: 6890462D6547A
 - expected_values:
     2008_TQ_CONV_SLIP_SPD: 1088
   response: 6890462D65490

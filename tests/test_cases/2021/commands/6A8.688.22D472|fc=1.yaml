@@ -1,11 +1,11 @@
 command_id: 6A8.688.22D472|fc=1
 test_cases:
 - expected_values:
-    2008_LOW_P_FUEL_PMP: 260.01999
-  response: 6880562D4726592
+    2008_LOW_P_FUEL_PMP: 210.69
+  response: 6880562D472524D
 - expected_values:
-    2008_LOW_P_FUEL_PMP: 278.90999
-  response: 6880562D4726CF3
+    2008_LOW_P_FUEL_PMP: 220.14
+  response: 6880562D47255FE
 - expected_values:
     2008_LOW_P_FUEL_PMP: 284.15999
   response: 6880562D4726F00

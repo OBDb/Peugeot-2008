@@ -6,3 +6,21 @@ test_cases:
 - expected_values:
     2008_AAT_6A8: 19
   response: 6880562D4140013
+- expected_values:
+    2008_AAT_6A8: 23
+  response: 6880562D4140017
+- expected_values:
+    2008_AAT_6A8: 24
+  response: 6880562D4140018
+- expected_values:
+    2008_AAT_6A8: 25
+  response: 6880562D4140019
+- expected_values:
+    2008_AAT_6A8: 26
+  response: 6880562D414001A
+- expected_values:
+    2008_AAT_6A8: 27
+  response: 6880562D414001B
+- expected_values:
+    2008_AAT_6A8: 28
+  response: 6880562D414001C

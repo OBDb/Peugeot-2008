@@ -1,6 +1,18 @@
 command_id: 6A8.688.22D496|fc=1
 test_cases:
 - expected_values:
+    2008_SERVICE_BAT_T_6A8: 24
+  response: 6880562D4960030
+- expected_values:
+    2008_SERVICE_BAT_T_6A8: 25
+  response: 6880562D4960032
+- expected_values:
+    2008_SERVICE_BAT_T_6A8: 26
+  response: 6880562D4960034
+- expected_values:
+    2008_SERVICE_BAT_T_6A8: 27
+  response: 6880562D4960036
+- expected_values:
     2008_SERVICE_BAT_T_6A8: 30
   response: 6880562D496003C
 - expected_values:

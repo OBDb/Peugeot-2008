@@ -1,20 +1,8 @@
 command_id: 6A9.689.22D615|fc=1
 test_cases:
 - expected_values:
-    2008_MEAS_CURRENT_P_C3: 90
-  response: 6890462D61509
+    2008_MEAS_CURRENT_P_C3: 80
+  response: 6890462D61508
 - expected_values:
-    2008_MEAS_CURRENT_P_C3: 100
-  response: 6890462D6150A
-- expected_values:
-    2008_MEAS_CURRENT_P_C3: 310
-  response: 6890462D6151F
-- expected_values:
-    2008_MEAS_CURRENT_P_C3: 380
-  response: 6890462D61526
-- expected_values:
-    2008_MEAS_CURRENT_P_C3: 390
-  response: 6890462D61527
-- expected_values:
-    2008_MEAS_CURRENT_P_C3: 430
-  response: 6890462D6152B
+    2008_MEAS_CURRENT_P_C3: 550
+  response: 6890462D61537

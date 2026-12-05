@@ -4,5 +4,5 @@ test_cases:
     2008_SLT_LINE_P_VARIATION: 260
   response: 6890462D6061A
 - expected_values:
-    2008_SLT_LINE_P_VARIATION: 480
-  response: 6890462D60630
+    2008_SLT_LINE_P_VARIATION: 540
+  response: 6890462D60636

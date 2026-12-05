@@ -1,8 +1,11 @@
 command_id: 6A8.688.22D422|fc=1
 test_cases:
 - expected_values:
-    2008_ENG_CTRL_COMPUTER_V: 13.82
-  response: 6880562D4220566
+    2008_ENG_CTRL_COMPUTER_V: 12.1
+  response: 6880562D42204BA
 - expected_values:
-    2008_ENG_CTRL_COMPUTER_V: 14.93
-  response: 6880562D42205D5
+    2008_ENG_CTRL_COMPUTER_V: 12.76
+  response: 6880562D42204FC
+- expected_values:
+    2008_ENG_CTRL_COMPUTER_V: 13.7
+  response: 6880562D422055A

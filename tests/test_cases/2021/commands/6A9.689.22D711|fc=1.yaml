@@ -4,5 +4,5 @@ test_cases:
     2008_VSS_6A9_6A9: 0
   response: 6890462D71100
 - expected_values:
-    2008_VSS_6A9_6A9: 80
-  response: 6890462D71150
+    2008_VSS_6A9_6A9: 111
+  response: 6890462D7116F

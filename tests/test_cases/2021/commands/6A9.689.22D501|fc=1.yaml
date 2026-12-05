@@ -24,3 +24,9 @@ test_cases:
 - expected_values:
     2008_ENGAGED_GEAR_6A9: 7
   response: 6890462D50107
+- expected_values:
+    2008_ENGAGED_GEAR_6A9: 8
+  response: 6890462D50108
+- expected_values:
+    2008_ENGAGED_GEAR_6A9: 9
+  response: 6890462D50109

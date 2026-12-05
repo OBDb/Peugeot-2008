@@ -1,8 +1,8 @@
 command_id: 6A9.689.22D555|fc=1
 test_cases:
 - expected_values:
-    2008_ECT_6A9: 86
-  response: 6890462D5557E
+    2008_ECT_6A9: 44
+  response: 6890462D55554
 - expected_values:
-    2008_ECT_6A9: 100
-  response: 6890462D5558C
+    2008_ECT_6A9: 103
+  response: 6890462D5558F

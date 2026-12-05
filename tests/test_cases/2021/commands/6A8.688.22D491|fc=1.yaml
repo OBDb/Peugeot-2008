@@ -7,5 +7,5 @@ test_cases:
     2008_ACCEL_PEDAL_POS_1: 3.10059
   response: 6880562D49100FE
 - expected_values:
-    2008_ACCEL_PEDAL_POS_1: 3.16162
-  response: 6880562D4910103
+    2008_ACCEL_PEDAL_POS_1: 6.45752
+  response: 6880562D4910211

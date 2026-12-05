@@ -4,8 +4,5 @@ test_cases:
     2008_AAT_6A9: 18
   response: 6890462D55274
 - expected_values:
-    2008_AAT_6A9: 18.5
-  response: 6890462D55275
-- expected_values:
-    2008_AAT_6A9: 19.5
-  response: 6890462D55277
+    2008_AAT_6A9: 29
+  response: 6890462D5528A

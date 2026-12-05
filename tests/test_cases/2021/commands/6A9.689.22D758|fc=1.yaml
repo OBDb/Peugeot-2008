@@ -6,3 +6,21 @@ test_cases:
 - expected_values:
     2008_NUM_ACTIVATIONS_P: 27469
   response: 6890762D75800006B4D
+- expected_values:
+    2008_NUM_ACTIVATIONS_P: 27470
+  response: 6890762D75800006B4E
+- expected_values:
+    2008_NUM_ACTIVATIONS_P: 27472
+  response: 6890762D75800006B50
+- expected_values:
+    2008_NUM_ACTIVATIONS_P: 27473
+  response: 6890762D75800006B51
+- expected_values:
+    2008_NUM_ACTIVATIONS_P: 27474
+  response: 6890762D75800006B52
+- expected_values:
+    2008_NUM_ACTIVATIONS_P: 27475
+  response: 6890762D75800006B53
+- expected_values:
+    2008_NUM_ACTIVATIONS_P: 27476
+  response: 6890762D75800006B54

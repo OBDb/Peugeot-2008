@@ -10,5 +10,5 @@ test_cases:
     2008_CRANK_SPD: 897
   response: 6880562D4620702
 - expected_values:
-    2008_CRANK_SPD: 1324
-  response: 6880562D4620A58
+    2008_CRANK_SPD: 1749
+  response: 6880562D4620DAA

@@ -9,3 +9,15 @@ test_cases:
 - expected_values:
     2008_NUM_GEAR_ENGAGEMENTS_N: 27570
   response: 6890762D74E00006BB2
+- expected_values:
+    2008_NUM_GEAR_ENGAGEMENTS_N: 27572
+  response: 6890762D74E00006BB4
+- expected_values:
+    2008_NUM_GEAR_ENGAGEMENTS_N: 27573
+  response: 6890762D74E00006BB5
+- expected_values:
+    2008_NUM_GEAR_ENGAGEMENTS_N: 27574
+  response: 6890762D74E00006BB6
+- expected_values:
+    2008_NUM_GEAR_ENGAGEMENTS_N: 27575
+  response: 6890762D74E00006BB7

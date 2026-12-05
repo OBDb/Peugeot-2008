@@ -4,8 +4,26 @@ test_cases:
     2008_CTRL_CURRENT_P_B2: 100
   response: 6890462D6220A
 - expected_values:
+    2008_CTRL_CURRENT_P_B2: 270
+  response: 6890462D6221B
+- expected_values:
     2008_CTRL_CURRENT_P_B2: 320
   response: 6890462D62220
 - expected_values:
+    2008_CTRL_CURRENT_P_B2: 460
+  response: 6890462D6222E
+- expected_values:
+    2008_CTRL_CURRENT_P_B2: 470
+  response: 6890462D6222F
+- expected_values:
+    2008_CTRL_CURRENT_P_B2: 480
+  response: 6890462D62230
+- expected_values:
     2008_CTRL_CURRENT_P_B2: 490
   response: 6890462D62231
+- expected_values:
+    2008_CTRL_CURRENT_P_B2: 500
+  response: 6890462D62232
+- expected_values:
+    2008_CTRL_CURRENT_P_B2: 630
+  response: 6890462D6223F
