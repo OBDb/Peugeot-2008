@@ -4,5 +4,5 @@ test_cases:
     2008_ODO_6A9: 98854
   response: 6890662D802018226
 - expected_values:
-    2008_ODO_6A9: 99041
-  response: 6890662D8020182E1
+    2008_ODO_6A9: 99057
+  response: 6890662D8020182F1
